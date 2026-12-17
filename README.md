@@ -19,6 +19,26 @@ The application generates alternative routes, retrieves weather forecasts along 
 - **Weather Heatmap:** Visualizes weather risk around checkpoints using colored heatmap areas.
 - **Forecast Timeline:** Allows users to explore weather conditions using a 0–48-hour forecast slider.
 - **Forecast Availability Handling:** Marks weather data as unavailable when the requested time is outside the provider's forecast horizon.
+ 
+
+## Application Screenshots
+
+### 1. Main Dashboard
+
+![StormHaul Main Dashboard](screenshots/main-dashboard.png)
+
+### 2. Route Map and Weather Heatmap
+
+![StormHaul Route Map and Weather Heatmap](screenshots/route-map.png)
+
+### 3. Route Comparison
+
+![StormHaul Route Comparison](screenshots/route-comparison.png)
+
+### 4. Weather Checkpoint Details
+
+![StormHaul Weather Checkpoints](screenshots/weather-checkpoints.png)
+
 
 ## Technology Stack
 
