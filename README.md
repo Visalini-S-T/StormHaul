@@ -266,6 +266,12 @@ python routing/test_api.py
 - Improved weather visualization.
 - Historical weather and route-risk analytics.
 
+## Live Application
+
+The StormHaul application is deployed and accessible here:
+
+[Open StormHaul Live](https://storm-haul-one.vercel.app/)
+
 ## Conclusion
 
 StormHaul combines route optimization, weather forecasting, load-aware risk assessment, and interactive geospatial visualization to support safer truck transportation decisions.
